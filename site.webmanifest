@@ -1,0 +1,19 @@
+{
+  "name": "分割印刷",
+  "short_name": "分割印刷",
+  "display": "browser",
+  "background_color": "#111113",
+  "theme_color": "#18181b",
+  "icons": [
+    {
+      "src": "./apple-touch-icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "./favicon.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    }
+  ]
+}
